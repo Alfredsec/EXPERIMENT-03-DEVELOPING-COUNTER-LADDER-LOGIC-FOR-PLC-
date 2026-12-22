@@ -1,8 +1,8 @@
 # EXPERIMENT-03-DEVELOPING-COUNTER-LADDER-LOGIC-FOR-PLC-
-## NAME: Sanjay M
-## REGISTER NUMBER: 212222110038
+## NAME: Alfred A B
+## REGISTER NUMBER: 212222110002
 ## DEPARTMENT: B.E.CSE(Iot)
-## YEAR: VI th YEAR
+
 
 ### Aim:
 To understand and implement various counter operations in Programmable Logic Controller (PLC) ladder logic.
